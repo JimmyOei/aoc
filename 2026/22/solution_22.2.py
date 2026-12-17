@@ -1,1 +1,0 @@
-input = open('./input_22.txt', 'r')
